@@ -1,0 +1,13 @@
+.animate-card-in {
+  animation: card-in 0.5s forwards ease-in-out;
+}
+
+@keyframes card-in {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

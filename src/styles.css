@@ -1,1 +1,64 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@theme {
+  /* Font */
+  --font-sans: "Noto Sans", sans-serif;
+
+  /* Font Size */
+  --text-base: 1rem;
+
+  /* Colors */
+  --color-midnight-50: #eff8ff;
+  --color-midnight-100: #daeeff;
+  --color-midnight-200: #bde3ff;
+  --color-midnight-300: #90d2ff;
+  --color-midnight-400: #5bb9ff;
+  --color-midnight-500: #3599fc;
+  --color-midnight-600: #1f7af1;
+  --color-midnight-700: #1763de;
+  --color-midnight-800: #1950b4;
+  --color-midnight-900: #1b468d;
+  --color-midnight-950: #0e1d39;
+
+  --color-sunset-orange-50: #fef3f2;
+  --color-sunset-orange-100: #fee3e2;
+  --color-sunset-orange-200: #ffccc9;
+  --color-sunset-orange-300: #fda9a4;
+  --color-sunset-orange-400: #f97770;
+  --color-sunset-orange-500: #f25c54;
+  --color-sunset-orange-600: #de2d24;
+  --color-sunset-orange-700: #bb221a;
+  --color-sunset-orange-800: #9a201a;
+  --color-sunset-orange-900: #80211c;
+  --color-sunset-orange-950: #460c09;
+
+  --color-primary-light-gradient: #ebf2fc;
+  --color-secondary-light-gradient: #eef8f9;
+
+  --color-primary-dark-gradient: #040918;
+  --color-secondary-dark-gradient: #091540;
+}
+
+@layer base {
+  html {
+    @apply overflow-y-scroll;
+    scrollbar-gutter: stable; /* Requiere soporte moderno */
+  }
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Keyframes */
+@keyframes fade-out {
+  from {
+    transform: translateY(0);
+    scale: 1.1;
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-10px);
+    scale: 0.9;
+  }
+}

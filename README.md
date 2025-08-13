@@ -1,59 +1,65 @@
-# ExtensionsUi
+# 📦 Extensions UI
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.
+This project is my **first contact with Angular**, created with the goal of **learning its fundamentals** while building an interactive extensions interface.  
+The idea is to explore key concepts such as **components, services, data binding, directives, and styling with TailwindCSS** in a practical environment.
 
-## Development server
+> Generated with [Angular CLI](https://github.com/angular/angular-cli) version **19.2.15**.
 
-To start a local development server, run:
+---
+
+## 🚀 Main Features
+- Extensions list with the ability to enable/disable each one.
+- Filters to display **active**, **inactive**, or **all** extensions.
+- Styled with **TailwindCSS** for a modern and responsive design.
+- Structured code to understand the organization of an Angular project.
+- First steps with **services**, **standalone components**, and basic data handling.
+
+---
+
+## 🖥️ Development Server
+To start a local development server:
 
 ```bash
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+# 📦 Generating New Components
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Angular CLI makes code generation easy. For example, to create a new component:
 
 ```bash
 ng generate component component-name
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+For a full list of available schematics (components, directives, pipes, etc.):
 
 ```bash
 ng generate --help
 ```
 
-## Building
+---
 
-To build the project run:
+## 🛠️ Building for Production
+
+To build the project:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The build artifacts will be stored in the `dist/` directory, optimized for performance.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## 🧪 Running Unit Tests
+
+To run unit tests with [Karma](https://karma-runner.github.io):
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+## 📸 Preview
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+![Extensions UI Preview](./extensions-ui-preview.png)
