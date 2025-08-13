@@ -16,6 +16,19 @@ The idea is to explore key concepts such as **components, services, data binding
 
 ---
 
+## 🌐 Live Demo
+Check out the live version of the project here:  
+[🔗 View Live Site](https://extensions-ui.vercel.app/)
+
+---
+
+## 🎯 Frontend Mentor Challenge
+This project is based on a **Frontend Mentor challenge**, which provided the design and general requirements.  
+You can check out the original challenge here:  
+[🔗 Frontend Mentor Challenge Link](https://www.frontendmentor.io/challenges/browser-extension-manager-ui-yNZnOfsMAp)
+
+---
+
 ## 🖥️ Development Server
 To start a local development server:
 
